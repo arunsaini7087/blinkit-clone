@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blinkit - Grocery Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <a href="#home">blink<span>it</span></a>
+        </div>
+
+        <div class="location">
+            <h3>Delivery in 10 minutes</h3>
+            <p>Ghaziabad, Uttar Pradesh</p>
+        </div>
+
+        <form class="search">
+            <input type="search"
+            placeholder="Search for groceries, vegetables...">
+            <button type="submit">Search</button>
+        </form>
+
+        <div class="login">
+            <a href="#login">Login</a>
+        </div>
+
+        <a href="#cart" class="cart-btn">🛒 My Cart</a>
+
+    </header>
+
+
+    <!-- MAIN SECTION -->
+    <main id="home">
+
+        <!-- HERO BANNER -->
+        <section class="hero">
+
+            <div class="hero-content">
+                <h1>Groceries delivered in minutes!</h1>
+
+                <p>
+                    Fresh fruits, vegetables and daily essentials
+                    delivered straight to your doorstep.
+                </p>
+
+                <a href="#products" class="shop-btn">
+                    Shop Now →
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=800"
+                alt="Fresh groceries">
+            </div>
+
+        </section>
+
+
+        <!-- OFFER BANNER -->
+        <section class="offer">
+
+            <h2>MEGA GROCERY SALE!</h2>
+
+            <p>Get exciting discounts on your daily essentials.</p>
+
+            <h3>UP TO 40% OFF</h3>
+
+            <a href="#products">Explore Offers →</a>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+        <section class="categories" id="categories">
+
+            <h2>Shop By Category</h2>
+
+            <div class="category-container">
+
+                <a href="#fruits" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=300" alt="Fruits">
+                    <h3>Fruits</h3>
+                </a>
+
+                <a href="#vegetables" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=300" alt="Vegetables">
+                    <h3>Vegetables</h3>
+                </a>
+
+                <a href="#dairy" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=300" alt="Dairy">
+                    <h3>Dairy</h3>
+                </a>
+
+                <a href="#snacks" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1621939514649-280e2aa6f7a4?w=300" alt="Snacks">
+                    <h3>Snacks</h3>
+                </a>
+
+                <a href="#drinks" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=300" alt="Drinks">
+                    <h3>Drinks</h3>
+                </a>
+
+                <a href="#personal-care" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=300" alt="Personal care">
+                    <h3>Personal Care</h3>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTS -->
+        <section class="products" id="products">
+
+            <h2>Popular Products</h2>
+
+            <p class="section-description">
+                Fresh products at the best prices.
+            </p>
+
+
+            <!-- FRUITS -->
+            <h3 class="category-heading" id="fruits">🍎 Fresh Fruits</h3>
+
+            <div class="product-container">
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400" alt="Banana">
+                    <h3>Fresh Banana</h3>
+                    <p>1 Dozen</p>
+                    <h4>₹60</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=400" alt="Apple">
+                    <h3>Fresh Apples</h3>
+                    <p>1 Kg</p>
+                    <h4>₹140</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=400" alt="Pineapple">
+                    <h3>Pineapple</h3>
+                    <p>1 Piece</p>
+                    <h4>₹70</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1518843875459-f738682238a6?w=400" alt="Strawberries">
+                    <h3>Strawberries</h3>
+                    <p>250 Gram</p>
+                    <h4>₹90</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+            </div>
+
+
+            <!-- VEGETABLES -->
+            <h3 class="category-heading" id="vegetables">🥦 Fresh Vegetables</h3>
+
+            <div class="product-container">
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=400" alt="Tomatoes">
+                    <h3>Fresh Tomatoes</h3>
+                    <p>1 Kg</p>
+                    <h4>₹35</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400" alt="Potatoes">
+                    <h3>Fresh Potatoes</h3>
+                    <p>1 Kg</p>
+                    <h4>₹30</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?w=400" alt="Broccoli">
+                    <h3>Fresh Broccoli</h3>
+                    <p>500 Gram</p>
+                    <h4>₹55</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1445282768818-728615cc910a?w=400" alt="Carrots">
+                    <h3>Fresh Carrots</h3>
+                    <p>500 Gram</p>
+                    <h4>₹40</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+            </div>
+
+
+            <!-- DAIRY -->
+            <h3 class="category-heading" id="dairy">🥛 Dairy Products</h3>
+
+            <div class="product-container">
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400" alt="Milk">
+                    <h3>Fresh Milk</h3>
+                    <p>1 Litre</p>
+                    <h4>₹65</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400" alt="Yogurt">
+                    <h3>Fresh Yogurt</h3>
+                    <p>400 Gram</p>
+                    <h4>₹45</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=400" alt="Cheese">
+                    <h3>Cheese</h3>
+                    <p>200 Gram</p>
+                    <h4>₹120</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400" alt="Butter">
+                    <h3>Fresh Butter</h3>
+                    <p>100 Gram</p>
+                    <h4>₹55</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+            </div>
+
+
+            <!-- SNACKS -->
+            <h3 class="category-heading" id="snacks">🍿 Snacks</h3>
+
+            <div class="product-container">
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=400" alt="Chips">
+                    <h3>Potato Chips</h3>
+                    <p>1 Pack</p>
+                    <h4>₹20</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400" alt="Cookies">
+                    <h3>Cookies</h3>
+                    <p>1 Pack</p>
+                    <h4>₹40</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1582176604856-e824b4736522?w=400" alt="Popcorn">
+                    <h3>Popcorn</h3>
+                    <p>1 Pack</p>
+                    <h4>₹35</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400" alt="Chocolate">
+                    <h3>Chocolate</h3>
+                    <p>1 Piece</p>
+                    <h4>₹50</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+            </div>
+
+
+            <!-- DRINKS -->
+            <h3 class="category-heading" id="drinks">🥤 Drinks</h3>
+
+            <div class="product-container">
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=400" alt="Juice">
+                    <h3>Fresh Juice</h3>
+                    <p>1 Bottle</p>
+                    <h4>₹60</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?w=400" alt="Cold drink">
+                    <h3>Cold Drink</h3>
+                    <p>750 ML</p>
+                    <h4>₹40</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400" alt="Green tea">
+                    <h3>Green Tea</h3>
+                    <p>1 Pack</p>
+                    <h4>₹90</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400" alt="Orange juice">
+                    <h3>Orange Juice</h3>
+                    <p>1 Bottle</p>
+                    <h4>₹75</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+            </div>
+
+
+            <!-- PERSONAL CARE -->
+            <h3 class="category-heading" id="personal-care">🧴 Personal Care</h3>
+
+            <div class="product-container">
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400" alt="Skin care">
+                    <h3>Skin Care Cream</h3>
+                    <p>100 Gram</p>
+                    <h4>₹150</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=400" alt="Shampoo">
+                    <h3>Hair Shampoo</h3>
+                    <p>180 ML</p>
+                    <h4>₹120</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=400" alt="Face wash">
+                    <h3>Face Wash</h3>
+                    <p>100 ML</p>
+                    <h4>₹99</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400" alt="Body lotion">
+                    <h3>Body Lotion</h3>
+                    <p>200 ML</p>
+                    <h4>₹180</h4>
+                    <a href="#cart" class="add-btn">Add to Cart</a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOPPING CART -->
+        <section class="cart-section" id="cart">
+
+            <h2>🛒 Shopping Cart</h2>
+
+            <div class="cart-box">
+
+                <h3>Your Shopping Cart</h3>
+
+                <p>Fresh Banana - ₹60</p>
+                <p>Fresh Milk - ₹65</p>
+                <p>Potato Chips - ₹20</p>
+
+                <hr>
+
+                <h3>Total Amount: ₹145</h3>
+
+                <p class="cart-note">
+                    This is a sample cart for project demonstration.
+                </p>
+
+                <a href="#products" class="shop-btn">
+                    Continue Shopping
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOGIN DEMONSTRATION -->
+        <section class="login-section" id="login">
+
+            <h2>Welcome to Blinkit!</h2>
+            <p>Login functionality is a visual demonstration only.</p>
+            <a href="#home" class="shop-btn">Back to Home</a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <h2>blink<span>it</span></h2>
+                <p>Your favourite grocery delivery website.</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>About Us</h3>
+                <a href="#home">Our Story</a>
+                <a href="#categories">Categories</a>
+                <a href="#products">Products</a>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <a href="mailto:info@example.com">Email Us</a>
+                <a href="tel:+911234567890">Call Us</a>
+                <a href="#home">Our Location</a>
+            </div>
+
+            <div class="footer-box">
+                <h3>Help</h3>
+                <a href="#cart">Shopping Cart</a>
+                <a href="#products">Order Products</a>
+                <a href="#home">FAQs</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Blinkit Clone | B.Tech Student Project</p>
+            <p>Made with HTML5 & CSS3</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
